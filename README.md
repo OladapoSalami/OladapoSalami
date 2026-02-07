@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Oladapo Salami
 
-<!--
-**OladapoSalami/OladapoSalami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Software Engineer, focusing on Software Engineering with a specialization in **Backend Development**. I am a **Robotics Enthusiast** passionate about the intersection of autonomous systems and efficient server-side logic.
 
-Here are some ideas to get you started:
+### 🛠️ Languages
+- **Current:** Python, TypeScript
+- **Learning Roadmap:** Java, C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current Project
+- **[python-learning-](https://github.com/[YOUR-USERNAME]/python-learning-)**
+  - **Settings Manager:** CRUD application for configuration management.
+  - **Hash Table:** Custom Unicode-based hash function with collision handling.
+  - **Polygon Calculator:** Class inheritance and geometry logic implementation.
+  - **Nth Fibonacci:** High-efficiency Dynamic Programming algorithm.
+
+### 📫 Get in Touch
+- **Gmail:** daposalami24@gmail.com
