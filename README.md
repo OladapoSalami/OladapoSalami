@@ -1,23 +1,33 @@
 # 👋 Hi, I'm Oladapo Salami
+### SWE | Robotics Enthusiast
 
-I am a Software Engineer, focusing on Software Engineering with a specialization in **Backend Development**. I am a **Robotics Enthusiast** passionate about the intersection of autonomous systems and efficient server-side logic.
+## ⚡ About Me
+I am a Software Engineer, specializing in building robust backend architectures and automated hardware systems.
 
-### 🛠️ Languages
-- **Current:** Python, TypeScript
-- **Learning Roadmap:** Java, C++
+## 🛠️ My Tech Stack
 
-### 🚀 Current Project
-- **[python-learning-](https://github.com/[YOUR-USERNAME]/python-learning-)**
-  - **Settings Manager:** CRUD application for configuration management.
-  - **Hash Table:** Custom Unicode-based hash function with collision handling.
-  - **Polygon Calculator:** Class inheritance and geometry logic implementation.
-  - **Nth Fibonacci:** High-efficiency Dynamic Programming algorithm.
+### 🚀 Languages
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### 🏗️ Frameworks & Libraries
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+
+### 🧰 Infrastructure & Tools
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+
+## 🛠️ Recent Projects
+
+**[Python Load Balancer & Proxy](https://github.com/OladapoSalami/python-load-balancer)**
+* **What it does:** Acts as a "Traffic Cop" for my other backend apps. It sits in front of my servers and decides where to send incoming requests.
+* **Key Feature:** I implemented a "Heartbeat" health-check. If one of my servers (like the Chat App) goes down, the Balancer detects it and stops sending traffic there so the whole system doesn't crash.
+* **Why I built it:** To understand how professional infrastructures stay online and how to bridge different network protocols (HTTP and TCP).
 
 ### 📫 Get in Touch
 - **Gmail:** daposalami24@gmail.com
-
-### 🎓 Certifications & Badges
-
-| Cloud Computing | AI Literacy |
-| :---: | :---: |
-| [![IBM Cloud Fundamentals](https://images.credly.com/size/110x110/images/635391d1-6677-44c1-840a-5c12e9b8973f/IBM_Cloud_Computing_Fundamentals.png)](https://www.credly.com/badges/a9095f60-e280-44d3-a20d-1d6e5bf9c9b7/public_url) | [![IBM AI Literacy](https://images.credly.com/size/110x110/images/5396561e-09a1-4328-98e3-a6f959c55b55/Badges_v8-07.png)](https://www.credly.com/badges/4c59e0dd-f08a-4353-84c4-2ec2f6e092d0/public_url) |
